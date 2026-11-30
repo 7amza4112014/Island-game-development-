@@ -1,0 +1,7 @@
+{"animations":{"source":"xbot","idle":"idle","walk":"walk","run":"run","sneak":"sneak_pose"},
+ "characters":[
+  {"id":"saidi","name":"الصعيدي","file":"saidi.glb","autoTPose":true,"wardrobe":true,"defaultOutfit":"hoodie_black"},
+  {"id":"michelle","name":"ميشيل","file":"michelle.glb","tposeClip":"TPose","emote":"SambaDance","female":true},
+  {"id":"soldier","name":"الحارس","file":"soldier.glb","tposeClip":"TPose"},
+  {"id":"xbot","name":"إكس بوت","file":"xbot.glb","tint":true,"hidden":true}
+ ]}

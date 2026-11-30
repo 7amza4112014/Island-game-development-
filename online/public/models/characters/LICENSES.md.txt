@@ -1,0 +1,15 @@
+# مصادر وتراخيص نماذج الشخصيات
+
+| الملف | المصدر | الترخيص |
+|---|---|---|
+| michelle.glb | Mixamo (Adobe) — شخصية "Michelle"، منقولة من مستودع three.js (examples/models/gltf/Michelle.glb) | شروط Mixamo: استخدام مجاني بلا رسوم داخل الألعاب والمشاريع الشخصية والتجارية، ولا يجوز إعادة توزيع الملفات كأصول منفصلة |
+| xbot.glb | Mixamo (Adobe) — "X Bot" مع حركات idle/walk/run، من مستودع three.js (examples/models/gltf/Xbot.glb) | نفس شروط Mixamo |
+| saidi.glb | Ready Player Me — الصورة الرمزية المرفقة بمستودع three.js (examples/models/gltf/readyplayer.me.glb، MIT للمستودع). حقوق الأصل: Ready Player Me | راجع شروط Ready Player Me قبل أي استخدام تجاري |
+| soldier.glb | Mixamo (Adobe) — "Vanguard"، من مستودع three.js (examples/models/gltf/Soldier.glb) | نفس شروط Mixamo |
+
+## إضافة شخصية خاصة بك (مثلًا شاب بملابس كاجوال)
+1. ادخل mixamo.com بحساب Adobe مجاني، اختر شخصية (مثل Remy أو Ty) ونزّلها بصيغة FBX مع Skin، بدون حركة (T-Pose).
+2. حوّلها إلى GLB (مثلًا عبر Blender: File → Export → glTF Binary).
+3. ضع الملف هنا وأضف سطرًا في manifest.json:
+   `{ "id": "remy", "name": "ريمي", "file": "remy.glb" }`
+4. الحركات (وقوف، مشي، جري) تُنقل تلقائيًا من xbot إلى أي شخصية بهيكل Mixamo.
